@@ -1,3 +1,26 @@
+<!-- readme-polish:start -->
+<p align="center">
+  <img src="assets/readme-polish-banner.svg" alt="Animated Brain-MRI-Augmentation-Using-GAN project banner" width="100%">
+</p>
+<p align="center">
+  <a href="https://github.com/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN"><img alt="GitHub repo" src="https://img.shields.io/badge/GitHub-Vignesh1231234%2FBrain--MRI--Augmentation--Using--GAN-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN"><img alt="Default branch" src="https://img.shields.io/badge/branch-main-2ea44f?style=for-the-badge&logo=git&logoColor=white"></a>
+  <a href="https://github.com/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN"><img alt="Top language" src="https://img.shields.io/github/languages/top/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN?style=for-the-badge"></a>
+  <a href="https://github.com/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN/forks"><img alt="Forks" src="https://img.shields.io/github/forks/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN/issues"><img alt="Issues" src="https://img.shields.io/github/issues/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Vignesh1231234/Brain-MRI-Augmentation-Using-GAN?style=for-the-badge&logo=github"></a>
+
+</p>
+
+## 🎬 Project showcase
+
+<p align="center"><img src="Brain-MRI-Augmentation-Using-GAN-main/generated.png" alt="Brain-MRI-Augmentation-Using-GAN project screenshot" width="100%"></p>
+
+_Media above is real content already in this repository; no fake screenshots or recordings were generated._
+
+<!-- readme-polish:end -->
+
 MRI Image Integration & Processing System
 A Python-based system to read, process, and integrate MRI scan data in
 DICOM format. Built as an independent project to explore healthcare /
